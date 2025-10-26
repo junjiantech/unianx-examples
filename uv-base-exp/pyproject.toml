@@ -1,0 +1,6 @@
+[project]
+name = "uv-base-exp"
+version = "0.0.1"
+dependencies = [
+    'Flask==3.1.2'
+]
